@@ -1,115 +1,82 @@
 
 {
   "trips": [
+    
     {
-      "id": "mahabaleshwar-2026",
-      "title": "Mahabaleshwar Diaries",
-      "location": "Mahabaleshwar",
-      "state": "Maharashtra",
+      "id": "ujjain-2026",
+      "title": "Ujjain Diaries",
+      "location": "Ujjain",
+      "state": "Madhya Pradesh",
       "country": "India",
-      "startDate": "2026-12-20",
+      "startDate": "2026-12-21",
       "endDate": "2026-12-22",
-      "coverImage": "https://dldwgpt8i1gmf.cloudfront.net/images/1780235901641-802650849.png",
-      "description": "Three days of beautiful mountains, sunsets, long drives and unforgettable memories.",
-      "category": "Friends",
-      "tags": ["Mountains", "Road Trip", "Nature"],
-      "companions": ["Pandurang", "Rahul", "Amit"],
-      "distance": "250 km",
+      "coverImage": "https://i.pinimg.com/736x/ff/8a/23/ff8a23e0d8b331be00db09c032e3706f.jpg",
+      "description": "A spiritual journey to the holy city of Ujjain, visiting ancient temples, sacred ghats and experiencing peaceful moments.",
+      "category": "Spiritual",
+      "tags": ["Mahakal", "Temple", "Spiritual"],
+      "companions": ["Pandurang", "Rahul", "Friends"],
+      "distance": "55 km",
       "rating": 5,
       "isFavorite": true,
       "highlights": [
-        "Watching the sunset",
-        "Exploring the mountains",
-        "Long drives with friends"
+        "Visiting Shri Mahakaleshwar Jyotirlinga",
+        "Exploring Ram Ghat",
+        "Experiencing the spiritual atmosphere",
+        "Evening temple visits"
       ],
-      "gallery": [
-        {
-          "id": 1,
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9w0OqzAxECFtsS4_yLekQ5yLY8BLq6S2ZKC3umXI7E-ssHbSj3oBxeQj1oZ_x46RfZP1uXQnRdpaZSgiV2JoS1t_ODx662ARzHc2Vih18XSvceOG_i8dhCA0UsPGTTlGqMYP0yjywTHk/s1600/IMG_1249.JPG",
-          "caption": "A beautiful mountain view",
-          "date": "2026-12-20",
-          "location": "Arthur Seat"
-        },
-        {
-          "id": 2,
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQvqUowvQGJQz_4bxsWpKpN5Ffb0JKPVadPaq0M6HXUrlKqanaCWdSTdt9&s=10",
-          "caption": "Golden hour memories",
-          "date": "2026-12-21",
-          "location": "Venna Lake"
-        }
-      ],
-      "videos": [],
-      "memories": [
-        {
-          "title": "The best evening",
-          "description": "Watching the sunset together was the best part of the trip.",
-          "date": "2026-12-20"
-        }
-      ]
-    },
-    {
-      "id": "lonavala-2026",
-      "title": "Lonavala Escape",
-      "location": "Lonavala",
-      "state": "Maharashtra",
-      "country": "India",
-      "startDate": "2026-08-15",
-      "endDate": "2026-08-16",
-      "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMCX3BFi5W5rA6IlvCtPSOSTVnXnAMdAhwQP-YI8eCuNP0IGnQQyEzj7Y&s=10",
-      "description": "A refreshing monsoon getaway filled with waterfalls and greenery.",
-      "category": "Friends",
-      "tags": ["Waterfalls", "Monsoon", "Adventure"],
-      "companions": ["Pandurang", "Rahul"],
-      "distance": "120 km",
-      "rating": 5,
-      "isFavorite": true,
-      "highlights": [
-        "Waterfall exploration",
-        "Rainy road trip",
-        "Beautiful landscapes"
-      ],
-      "gallery": [
-        {
-          "id": 1,
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMCX3BFi5W5rA6IlvCtPSOSTVnXnAMdAhwQP-YI8eCuNP0IGnQQyEzj7Y&s=10",
-          "caption": "Monsoon beauty",
-          "date": "2026-08-15",
-          "location": "Lonavala"
-        }
-      ],
+      "gallery": [],
       "videos": [],
       "memories": []
     },
     {
-      "id": "goa-2025",
-      "title": "Goa Memories",
-      "location": "Goa",
-      "state": "Goa",
+      "id": "omkareshwar-2026",
+      "title": "Omkareshwar Journey",
+      "location": "Omkareshwar",
+      "state": "Madhya Pradesh",
       "country": "India",
-      "startDate": "2025-12-10",
-      "endDate": "2025-12-14",
-      "coverImage": "https://cpjlcwamma.cloudimg.io/wp-content/uploads/2026/07/North-Goa-scene.png?width=1180&height=600&func=boundmin&force_format=webp&q=80",
-      "description": "Beach sunsets, beautiful coastlines and memories worth keeping forever.",
-      "category": "Friends",
-      "tags": ["Beach", "Sunset", "Travel"],
-      "companions": ["Pandurang", "Friends"],
-      "distance": "450 km",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-23",
+      "coverImage": "https://i.pinimg.com/1200x/1e/00/6f/1e006fc964d5e057226a9e5c3fae7c2e.jpg",
+      "description": "A peaceful journey to Omkareshwar, one of the sacred Jyotirlingas, surrounded by the beautiful Narmada River and scenic landscapes.",
+      "category": "Spiritual",
+      "tags": ["Jyotirlinga", "Narmada", "Temple", "Nature"],
+      "companions": ["Pandurang", "Rahul", "Friends"],
+      "distance": "80 km",
       "rating": 5,
-      "isFavorite": false,
+      "isFavorite": true,
       "highlights": [
-        "Beach sunsets",
-        "Exploring the coastline",
-        "Night walks"
+        "Visiting Omkareshwar Jyotirlinga",
+        "Exploring the Narmada River",
+        "Enjoying beautiful island views",
+        "Experiencing peaceful temple surroundings"
       ],
-      "gallery": [
-        {
-          "id": 1,
-          "image": "https://cpjlcwamma.cloudimg.io/wp-content/uploads/2026/07/North-Goa-scene.png?width=1180&height=600&func=boundmin&force_format=webp&q=80",
-          "caption": "Sunset by the beach",
-          "date": "2025-12-11",
-          "location": "Baga Beach"
-        }
+      "gallery": [],
+      "videos": [],
+      "memories": []
+    },
+    {
+      "id": "indore-2026",
+      "title": "Indore Diaries",
+      "location": "Indore",
+      "state": "Madhya Pradesh",
+      "country": "India",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-21",
+      "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOeeyuI3FTD4kmHGOfrYJZCxB-WcOzloyZuCAarxibtg&s=10",
+      "description": "Exploring the beautiful city of Indore, enjoying delicious street food, historic places and unforgettable memories.",
+      "category": "Friends",
+      "tags": ["City", "Food", "Exploration"],
+      "companions": ["Pandurang", "Rahul", "Friends"],
+      "distance": "650 km",
+      "rating": 5,
+      "isFavorite": true,
+      "highlights": [
+        "Exploring Rajwada Palace",
+        "Enjoying Sarafa Bazaar street food",
+        "Visiting Chappan Dukan",
+        "Exploring the city with friends"
       ],
+      "gallery": [],
       "videos": [],
       "memories": []
     }
