@@ -159,6 +159,262 @@
           "description": "Exploring Indore and enjoying its famous street food."
         }
       ]
+    },
+    {
+  "id": "lavasa-2026",
+  "serialNo": 3,
+  "slug": "lavasa-diaries",
+  "title": "Lavasa Diaries",
+  "location": "Lavasa",
+  "state": "Maharashtra",
+  "country": "India",
+  "region": "Western India",
+  "latitude": 18.4077,
+  "longitude": 73.5066,
+  "mapLabel": "Lavasa",
+  "routeOrder": 4,
+  "featured": false,
+  "startDate": "2026-12-XX",
+  "endDate": "2026-12-XX",
+  "duration": "1 Day",
+  "highlightImage": "/images/lavasa/highlight.jpg",
+  "coverImage": "/images/lavasa/cover.jpg",
+  "description": "A refreshing getaway to Lavasa, surrounded by beautiful hills, scenic lake views, winding roads and peaceful landscapes. A memorable escape filled with nature and beautiful moments.",
+  "category": "Nature",
+  "tags": [
+    "Lavasa",
+    "Lake",
+    "Mountains",
+    "Nature",
+    "Road Trip"
+  ],
+  "companions": [
+    "Pandurang",
+    "Rahul",
+    "Friends"
+  ],
+  "distance": "Add distance",
+  "rating": 5,
+  "isFavorite": true,
+  "highlights": [
+    {
+      "title": "Lakeside Views",
+      "image": "/images/lavasa/highlight-1.jpg"
+    },
+    {
+      "title": "Beautiful Mountain Landscapes",
+      "image": "/images/lavasa/highlight-2.jpg"
+    },
+    {
+      "title": "Lavasa Waterfront",
+      "image": "/images/lavasa/highlight-3.jpg"
     }
+  ],
+  "gallery": [
+    "/images/lavasa/photo-1.jpg",
+    "/images/lavasa/photo-2.jpg",
+    "/images/lavasa/photo-3.jpg"
+  ],
+  "videos": [],
+  "memories": [
+    {
+      "title": "A Peaceful Escape",
+      "description": "Enjoying the scenic beauty, fresh air and peaceful atmosphere of Lavasa."
+    }
+  ]
+},
+{
+  "id": "lalbaugcha-raja-2026",
+  "serialNo": 4,
+  "slug": "lalbaugcha-raja-darshan",
+  "title": "Lalbaugcha Raja Darshan",
+  "location": "Lalbaug",
+  "state": "Maharashtra",
+  "country": "India",
+  "region": "Western India",
+  "latitude": 18.9932,
+  "longitude": 72.8377,
+  "mapLabel": "Lalbaugcha Raja",
+  "routeOrder": 5,
+  "featured": false,
+  "startDate": "2026-XX-XX",
+  "endDate": "2026-XX-XX",
+  "duration": "1 Day",
+  "highlightImage": "/images/lalbaugcha-raja/highlight.jpg",
+  "coverImage": "/images/lalbaugcha-raja/cover.jpg",
+  "description": "A memorable visit to the famous Lalbaugcha Raja in Mumbai. Experiencing the devotion, grand decorations, festive atmosphere and the blessings of Ganpati Bappa made this visit truly special.",
+  "category": "Spiritual",
+  "tags": [
+    "Lalbaugcha Raja",
+    "Ganpati Bappa",
+    "Mumbai",
+    "Darshan",
+    "Festival",
+    "Spiritual"
+  ],
+  "companions": [
+    "Pandurang",
+    "Rahul",
+    "Friends"
+  ],
+  "distance": "Add distance",
+  "rating": 5,
+  "isFavorite": true,
+  "highlights": [
+    {
+      "title": "Lalbaugcha Raja Darshan",
+      "image": "/images/lalbaugcha-raja/highlight-1.jpg"
+    },
+    {
+      "title": "Beautiful Ganpati Decoration",
+      "image": "/images/lalbaugcha-raja/highlight-2.jpg"
+    },
+    {
+      "title": "Festive Atmosphere",
+      "image": "/images/lalbaugcha-raja/highlight-3.jpg"
+    }
+  ],
+  "gallery": [
+    "/images/lalbaugcha-raja/photo-1.jpg",
+    "/images/lalbaugcha-raja/photo-2.jpg",
+    "/images/lalbaugcha-raja/photo-3.jpg"
+  ],
+  "videos": [],
+  "memories": [
+    {
+      "title": "Ganpati Bappa Morya!",
+      "description": "A special moment filled with devotion, positive energy and unforgettable memories with Bappa."
+    }
+  ]
+},
+{
+  "id": "bhimashankar-2026",
+  "serialNo": 5,
+  "slug": "bhimashankar-journey",
+  "title": "Bhimashankar Diaries",
+  "location": "Bhimashankar",
+  "state": "Maharashtra",
+  "country": "India",
+  "region": "Western India",
+  "latitude": 19.0728,
+  "longitude": 73.5354,
+  "mapLabel": "Bhimashankar",
+  "routeOrder": 6,
+  "featured": false,
+  "startDate": "2026-XX-XX",
+  "endDate": "2026-XX-XX",
+  "duration": "1 Day",
+  "highlightImage": "/images/bhimashankar/highlight.jpg",
+  "coverImage": "/images/bhimashankar/cover.jpg",
+  "description": "A spiritual journey to Bhimashankar, one of the twelve Jyotirlingas of Lord Shiva. Surrounded by the beautiful Sahyadri mountains and lush green forests, this trip was a memorable blend of devotion, nature and peaceful moments.",
+  "category": "Spiritual",
+  "tags": [
+    "Bhimashankar",
+    "Jyotirlinga",
+    "Lord Shiva",
+    "Temple",
+    "Sahyadri",
+    "Nature"
+  ],
+  "companions": [
+    "Pandurang",
+    "Rahul",
+    "Friends"
+  ],
+  "distance": "Add distance",
+  "rating": 5,
+  "isFavorite": true,
+  "highlights": [
+    {
+      "title": "Bhimashankar Temple",
+      "image": "/images/bhimashankar/highlight-1.jpg"
+    },
+    {
+      "title": "Jyotirlinga Darshan",
+      "image": "/images/bhimashankar/highlight-2.jpg"
+    },
+    {
+      "title": "Sahyadri Mountain Views",
+      "image": "/images/bhimashankar/highlight-3.jpg"
+    }
+  ],
+  "gallery": [
+    "/images/bhimashankar/photo-1.jpg",
+    "/images/bhimashankar/photo-2.jpg",
+    "/images/bhimashankar/photo-3.jpg"
+  ],
+  "videos": [],
+  "memories": [
+    {
+      "title": "Har Har Mahadev!",
+      "description": "A peaceful and memorable visit to Bhimashankar, seeking the blessings of Lord Shiva and enjoying the beauty of the Sahyadri hills."
+    }
+  ]
+},
+{
+  "id": "missing-link-2026",
+  "serialNo": 6,
+  "slug": "missing-link-diaries",
+  "title": "Missing Link Diaries",
+  "location": "Mumbai–Pune Expressway",
+  "state": "Maharashtra",
+  "country": "India",
+  "region": "Western India",
+  "latitude": 18.9833,
+  "longitude": 73.3000,
+  "mapLabel": "Mumbai–Pune Missing Link",
+  "routeOrder": 7,
+  "featured": false,
+  "startDate": "2026-XX-XX",
+  "endDate": "2026-XX-XX",
+  "duration": "1 Day",
+  "highlightImage": "/images/missing-link/highlight.jpg",
+  "coverImage": "/images/missing-link/cover.jpg",
+  "description": "A memorable drive along the Mumbai–Pune Expressway Missing Link, surrounded by the beautiful Sahyadri mountains. The stunning valley views, tunnels, bridges and scenic landscapes make this engineering marvel an unforgettable road-trip experience.",
+  "category": "Adventure",
+  "tags": [
+    "Missing Link",
+    "Mumbai Pune Expressway",
+    "Road Trip",
+    "Sahyadri",
+    "Mountains",
+    "Engineering Marvel"
+  ],
+  "companions": [
+    "Pandurang",
+    "Rahul",
+    "Friends"
+  ],
+  "distance": "Add distance",
+  "rating": 5,
+  "isFavorite": true,
+  "highlights": [
+    {
+      "title": "Scenic Mountain Views",
+      "image": "/images/missing-link/highlight-1.jpg"
+    },
+    {
+      "title": "Expressway Tunnels",
+      "image": "/images/missing-link/highlight-2.jpg"
+    },
+    {
+      "title": "Beautiful Valley Bridges",
+      "image": "/images/missing-link/highlight-3.jpg"
+    }
+  ],
+  "gallery": [
+    "/images/missing-link/photo-1.jpg",
+    "/images/missing-link/photo-2.jpg",
+    "/images/missing-link/photo-3.jpg"
+  ],
+  "videos": [],
+  "memories": [
+    {
+      "title": "A Drive Above the Clouds",
+      "description": "Enjoying the breathtaking Sahyadri views and experiencing one of Maharashtra's remarkable road engineering projects."
+    }
+  ],
+  "mapLink": "https://www.google.com/maps/search/?api=1&query=Mumbai+Pune+Expressway+Missing+Link"
+}
   ]
 }
