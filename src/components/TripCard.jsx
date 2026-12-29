@@ -2,7 +2,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, MapPin, CalendarDays } from "lucide-react";
+import {
+  ArrowUpRight,
+  MapPin,
+  CalendarDays,
+} from "lucide-react";
+
 import Link from "next/link";
 
 export default function TripCard({ trip }) {
@@ -14,6 +19,7 @@ export default function TripCard({ trip }) {
     >
       <Link href={`/trips/${trip.id}`}>
         <div className="relative h-[380px] overflow-hidden rounded-2xl bg-neutral-200">
+
           <motion.img
             src={trip.coverImage}
             alt={trip.title}
@@ -29,6 +35,7 @@ export default function TripCard({ trip }) {
           </span>
 
           <div className="absolute bottom-6 left-6 right-6 text-white">
+
             <div className="flex items-center gap-2 text-xs text-white/75 mb-3">
               <MapPin size={13} />
               {trip.location}
@@ -50,6 +57,7 @@ export default function TripCard({ trip }) {
                 <ArrowUpRight size={19} />
               </span>
             </div>
+
           </div>
         </div>
       </Link>

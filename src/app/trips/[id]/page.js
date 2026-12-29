@@ -35,7 +35,7 @@ export default async function TripDetails({ params }) {
       <section className="max-w-6xl mx-auto px-6">
         <div className="relative h-[350px] md:h-[550px] rounded-3xl overflow-hidden">
           <img
-            src={trip.coverImage}
+            src={trip.highlightImage}
             alt={trip.title}
             className="w-full h-full object-cover"
           />
@@ -125,25 +125,46 @@ export default async function TripDetails({ params }) {
       </section>
 
       {/* Highlights */}
-      <section className="max-w-6xl mx-auto px-6 pb-14">
-        <h2 className="text-2xl font-semibold mb-6">
-          Trip Highlights
-        </h2>
+      {/* Highlights */}
+<section className="max-w-6xl mx-auto px-6 pb-14">
+  <div className="mb-8">
+    <p className="text-xs tracking-[0.25em] uppercase text-neutral-400">
+      Best Moments
+    </p>
 
-        <div className="grid sm:grid-cols-3 gap-4">
-          {trip.highlights.map((highlight, index) => (
-            <div
-              key={index}
-              className="bg-white border border-neutral-200 p-6 rounded-2xl"
-            >
-              <span className="text-neutral-400 text-sm">
-                0{index + 1}
-              </span>
-              <p className="mt-3 font-medium">{highlight}</p>
-            </div>
-          ))}
+    <h2 className="text-3xl font-semibold mt-2">
+      Trip Highlights
+    </h2>
+  </div>
+
+  <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    {trip.highlights.map((highlight, index) => (
+      <div
+        key={index}
+        className="group overflow-hidden rounded-2xl bg-white border border-neutral-200"
+      >
+        <div className="h-[260px] overflow-hidden">
+          <img
+            src={highlight.image}
+            alt={highlight.title}
+            loading="lazy"
+            className="w-full h-full object-cover transition duration-700 group-hover:scale-105"
+          />
         </div>
-      </section>
+
+        <div className="p-5">
+          <span className="text-xs text-neutral-400">
+            0{index + 1}
+          </span>
+
+          <h3 className="text-lg font-medium mt-2">
+            {highlight.title}
+          </h3>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
 
       {/* Photo Gallery */}
       <section className="max-w-6xl mx-auto px-6 pb-20">

@@ -1,16 +1,25 @@
 
 {
   "trips": [
-    
     {
       "id": "ujjain-2026",
+      "serialNo": 1,
+      "slug": "ujjain-diaries",
       "title": "Ujjain Diaries",
       "location": "Ujjain",
       "state": "Madhya Pradesh",
       "country": "India",
+      "region": "Central India",
+      "latitude": 23.1765,
+      "longitude": 75.7885,
+      "mapLabel": "Ujjain",
+      "routeOrder": 1,
+      "featured": true,
       "startDate": "2026-12-21",
       "endDate": "2026-12-22",
-      "coverImage": "https://i.pinimg.com/736x/ff/8a/23/ff8a23e0d8b331be00db09c032e3706f.jpg",
+      "duration": "2 Days",
+      "highlightImage": "https://i.pinimg.com/736x/ff/8a/23/ff8a23e0d8b331be00db09c032e3706f.jpg",
+      "coverImage": "https://i.pinimg.com/736x/14/f7/5b/14f75b15748a4ff94f2a1f4e7cb4acef.jpg",
       "description": "A spiritual journey to the holy city of Ujjain, visiting ancient temples, sacred ghats and experiencing peaceful moments.",
       "category": "Spiritual",
       "tags": ["Mahakal", "Temple", "Spiritual"],
@@ -19,24 +28,51 @@
       "rating": 5,
       "isFavorite": true,
       "highlights": [
-        "Visiting Shri Mahakaleshwar Jyotirlinga",
-        "Exploring Ram Ghat",
-        "Experiencing the spiritual atmosphere",
-        "Evening temple visits"
+        {
+    "title": "Mahakaleshwar Jyotirlinga",
+    "image": "/images/ujjain/highlight-1.jpg"
+  },
+  {
+    "title": "Ram Ghat",
+    "image": "/images/ujjain/highlight-2.jpg"
+  },
+  {
+    "title": "Evening Temple Visit",
+    "image": "/images/ujjain/highlight-3.jpg"
+  }
       ],
-      "gallery": [],
+      "gallery": [
+        "/images/ujjain/photo-1.jpg",
+        "/images/ujjain/photo-2.jpg",
+        "/images/ujjain/photo-3.jpg"
+      ],
       "videos": [],
-      "memories": []
+      "memories": [
+        {
+          "title": "A spiritual beginning",
+          "description": "Starting the journey with blessings at the holy city of Ujjain."
+        }
+      ]
     },
     {
       "id": "omkareshwar-2026",
+      "serialNo": 3,
+      "slug": "omkareshwar-journey",
       "title": "Omkareshwar Journey",
       "location": "Omkareshwar",
       "state": "Madhya Pradesh",
       "country": "India",
+      "region": "Central India",
+      "latitude": 22.2425,
+      "longitude": 76.1511,
+      "mapLabel": "Omkareshwar",
+      "routeOrder": 3,
+      "featured": false,
       "startDate": "2026-12-22",
       "endDate": "2026-12-23",
-      "coverImage": "https://i.pinimg.com/1200x/1e/00/6f/1e006fc964d5e057226a9e5c3fae7c2e.jpg",
+      "duration": "2 Days",
+      "highlightImage": "https://images.pexels.com/photos/35378814/pexels-photo-35378814.jpeg",
+      "coverImage": "https://images.pexels.com/photos/35378820/pexels-photo-35378820.jpeg",
       "description": "A peaceful journey to Omkareshwar, one of the sacred Jyotirlingas, surrounded by the beautiful Narmada River and scenic landscapes.",
       "category": "Spiritual",
       "tags": ["Jyotirlinga", "Narmada", "Temple", "Nature"],
@@ -45,24 +81,51 @@
       "rating": 5,
       "isFavorite": true,
       "highlights": [
-        "Visiting Omkareshwar Jyotirlinga",
-        "Exploring the Narmada River",
-        "Enjoying beautiful island views",
-        "Experiencing peaceful temple surroundings"
+        {
+    "title": "Mahakaleshwar Jyotirlinga",
+    "image": "/images/ujjain/highlight-1.jpg"
+  },
+  {
+    "title": "Ram Ghat",
+    "image": "/images/ujjain/highlight-2.jpg"
+  },
+  {
+    "title": "Evening Temple Visit",
+    "image": "/images/ujjain/highlight-3.jpg"
+  }
       ],
-      "gallery": [],
+      "gallery": [
+        "/images/omkareshwar/photo-1.jpg",
+        "/images/omkareshwar/photo-2.jpg",
+        "/images/omkareshwar/photo-3.jpg"
+      ],
       "videos": [],
-      "memories": []
+      "memories": [
+        {
+          "title": "Along the Narmada",
+          "description": "Enjoying the peaceful surroundings of the Narmada River."
+        }
+      ]
     },
     {
       "id": "indore-2026",
+      "serialNo": 2,
+      "slug": "indore-diaries",
       "title": "Indore Diaries",
       "location": "Indore",
       "state": "Madhya Pradesh",
       "country": "India",
+      "region": "Central India",
+      "latitude": 22.7196,
+      "longitude": 75.8577,
+      "mapLabel": "Indore",
+      "routeOrder": 2,
+      "featured": false,
       "startDate": "2026-12-20",
       "endDate": "2026-12-21",
-      "coverImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOeeyuI3FTD4kmHGOfrYJZCxB-WcOzloyZuCAarxibtg&s=10",
+      "duration": "2 Days",
+      "highlightImage": "/gandi.jpg",
+      "coverImage": "/56.jpg",
       "description": "Exploring the beautiful city of Indore, enjoying delicious street food, historic places and unforgettable memories.",
       "category": "Friends",
       "tags": ["City", "Food", "Exploration"],
@@ -71,14 +134,31 @@
       "rating": 5,
       "isFavorite": true,
       "highlights": [
-        "Exploring Rajwada Palace",
-        "Enjoying Sarafa Bazaar street food",
-        "Visiting Chappan Dukan",
-        "Exploring the city with friends"
+        {
+    "title": "Mahakaleshwar Jyotirlinga",
+    "image": "/images/ujjain/highlight-1.jpg"
+  },
+  {
+    "title": "Ram Ghat",
+    "image": "/images/ujjain/highlight-2.jpg"
+  },
+  {
+    "title": "Evening Temple Visit",
+    "image": "/images/ujjain/highlight-3.jpg"
+  }
       ],
-      "gallery": [],
+      "gallery": [
+        "/images/indore/photo-1.jpg",
+        "/images/indore/photo-2.jpg",
+        "/images/indore/photo-3.jpg"
+      ],
       "videos": [],
-      "memories": []
+      "memories": [
+        {
+          "title": "Food and friends",
+          "description": "Exploring Indore and enjoying its famous street food."
+        }
+      ]
     }
   ]
 }
