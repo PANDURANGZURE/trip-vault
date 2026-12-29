@@ -47,11 +47,11 @@ const stagger = {
 };
 
 export default function Home() {
+  // Sort trips according to serialNo
   const trips = useMemo(
     () =>
       [...tripsData.trips].sort(
-        (a, b) =>
-          new Date(b.startDate) - new Date(a.startDate)
+        (a, b) => Number(a.serialNo) - Number(b.serialNo)
       ),
     []
   );
@@ -150,83 +150,83 @@ export default function Home() {
         </div>
       </motion.nav>
 
-      
-<section className="max-w-7xl mx-auto px-6 md:px-16 pt-16 md:pt-24 pb-20">
+      {/* Hero Section */}
+      <section className="max-w-7xl mx-auto px-6 md:px-16 pt-16 md:pt-24 pb-20">
 
-  {/* Intro */}
-  <motion.div
-    initial={{ opacity: 0, y: 15 }}
-    animate={{ opacity: 1, y: 0 }}
-    transition={{ duration: 0.7 }}
-  >
-    <p className="text-xs uppercase tracking-[0.2em] text-neutral-500">
-      Personal travel diary · 2026
-    </p>
-
-    <div className="mt-8 grid md:grid-cols-2 gap-8 md:gap-16 items-end">
-
-      <h1 className="text-5xl md:text-7xl lg:text-8xl font-medium tracking-[-0.06em] leading-[0.95]">
-        Places I've
-        <br />
-        <span className="font-serif italic font-normal text-neutral-400">
-          been.
-        </span>
-      </h1>
-
-      <div className="md:pb-2">
-        <p className="max-w-sm text-sm md:text-base text-neutral-400 leading-7">
-          A collection of places, people and moments
-          from the journeys I've experienced.
-          Nothing fancy, just memories worth keeping.
-        </p>
-
-        <a
-          href="#trips"
-          className="inline-flex items-center gap-3 mt-6 text-sm border-b border-white/50 pb-2 hover:border-white transition-colors"
+        {/* Intro */}
+        <motion.div
+          initial={{ opacity: 0, y: 15 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7 }}
         >
-          Browse all journeys
-          <ArrowDown size={15} />
-        </a>
-      </div>
+          <p className="text-xs uppercase tracking-[0.2em] text-neutral-500">
+            Personal travel diary · 2026
+          </p>
 
-    </div>
-  </motion.div>
+          <div className="mt-8 grid md:grid-cols-2 gap-8 md:gap-16 items-end">
 
-  {/* Hero photograph */}
-  <motion.div
-    initial={{ opacity: 0 }}
-    animate={{ opacity: 1 }}
-    transition={{ duration: 1 }}
-    className="mt-14 md:mt-20"
-  >
-    <div className="relative overflow-hidden bg-[#111111]">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-medium tracking-[-0.06em] leading-[0.95]">
+              Places I've
+              <br />
+              <span className="font-serif italic font-normal text-neutral-400">
+                been.
+              </span>
+            </h1>
 
-      <img
-        src="/heropic.jpeg"
-        alt="A peaceful mountain lake surrounded by mountains"
-        className="w-full h-[300px] md:h-[520px] object-cover grayscale-[35%]"
-      />
+            <div className="md:pb-2">
+              <p className="max-w-sm text-sm md:text-base text-neutral-400 leading-7">
+                A collection of places, people and moments
+                from the journeys I've experienced.
+                Nothing fancy, just memories worth keeping.
+              </p>
 
-      <div className="absolute bottom-0 left-0 right-0 p-5 md:p-8 bg-gradient-to-t from-black/60 to-transparent">
-        <p className="text-[10px] tracking-[0.2em] uppercase text-white/70">
-          A collection of memories
-        </p>
-        <p className="text-white text-lg md:text-2xl mt-2 font-serif italic">
-          The best moments are lived, not planned.
-        </p>
-      </div>
+              <a
+                href="#trips"
+                className="inline-flex items-center gap-3 mt-6 text-sm border-b border-white/50 pb-2 hover:border-white transition-colors"
+              >
+                Browse all journeys
+                <ArrowDown size={15} />
+              </a>
+            </div>
 
-    </div>
+          </div>
+        </motion.div>
 
-    {/* Image caption */}
-    <div className="flex justify-between items-center mt-4 text-[10px] md:text-xs uppercase tracking-widest text-neutral-500">
-      <span>Travel journal / 001</span>
-      <span>India & beyond</span>
-    </div>
-  </motion.div>
+        {/* Hero Photograph */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 1 }}
+          className="mt-14 md:mt-20"
+        >
+          <div className="relative overflow-hidden bg-[#111111]">
 
-</section>
+            <img
+              src="/heropic.jpeg"
+              alt="A peaceful mountain lake surrounded by mountains"
+              className="w-full h-[300px] md:h-[520px] object-cover grayscale-[35%]"
+            />
 
+            <div className="absolute bottom-0 left-0 right-0 p-5 md:p-8 bg-gradient-to-t from-black/60 to-transparent">
+              <p className="text-[10px] tracking-[0.2em] uppercase text-white/70">
+                A collection of memories
+              </p>
+
+              <p className="text-white text-lg md:text-2xl mt-2 font-serif italic">
+                The best moments are lived, not planned.
+              </p>
+            </div>
+
+          </div>
+
+          {/* Image Caption */}
+          <div className="flex justify-between items-center mt-4 text-[10px] md:text-xs uppercase tracking-widest text-neutral-500">
+            <span>Travel journal / 001</span>
+            <span>India & beyond</span>
+          </div>
+        </motion.div>
+
+      </section>
 
       {/* Statistics */}
       {/* <section className="max-w-7xl mx-auto px-6 md:px-16 pb-24">
