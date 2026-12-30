@@ -30,7 +30,7 @@
       "highlights": [
         {
     "title": "Mahakaleshwar Jyotirlinga",
-    "image": "/images/ujjain/highlight-1.jpg"
+    "image": "https://images.pexels.com/photos/35378814/pexels-photo-35378814.jpeg"
   },
   {
     "title": "Ram Ghat",
@@ -42,7 +42,7 @@
   }
       ],
       "gallery": [
-        "/images/ujjain/photo-1.jpg",
+        "https://images.pexels.com/photos/35378814/pexels-photo-35378814.jpeg",
         "/images/ujjain/photo-2.jpg",
         "/images/ujjain/photo-3.jpg"
       ],
@@ -136,7 +136,7 @@
       "highlights": [
         {
     "title": "Mahakaleshwar Jyotirlinga",
-    "image": "/images/ujjain/highlight-1.jpg"
+    "image": "https://images.pexels.com/photos/35378814/pexels-photo-35378814.jpeg"
   },
   {
     "title": "Ram Ghat",
@@ -148,11 +148,26 @@
   }
       ],
       "gallery": [
-        "/images/indore/photo-1.jpg",
-        "/images/indore/photo-2.jpg",
-        "/images/indore/photo-3.jpg"
-      ],
-      "videos": [],
+  "/indore/IMG_2912.png",
+  "/indore/IMG_2940.png",
+  "/indore/IMG_2941.png",
+  "/indore/IMG_2944.png",
+  "/indore/IMG_2964.png",
+  "/indore/IMG_2972.png",
+  "/indore/IMG_2993.png",
+  "/indore/IMG_3036.png",
+  "/indore/IMG_3050.png",
+  "/indore/IMG_3065.png",
+  "/indore/IMG_3068.png",
+  "/indore/IMG_3078.png"
+],
+"videos": [
+  "/indore/IMG_3048.MOV",
+  "/indore/IMG_3055.MOV",
+  "/indore/IMG_3058.MOV",
+  "/indore/IMG_3223.MOV",
+  "/indore/lv_0_20260606093323.mp4"
+],
       "memories": [
         {
           "title": "Food and friends",
